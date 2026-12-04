@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My furniture</title>
+    <!-- stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+    <!--favicon-->
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8yRl4AdUu6zjEqfk_V947g2ps4K4X7WwvRcXi81diZw&s=10"
+    />
+    <!-- fondawesome cdn link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- google fond -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montenegrin+Gothic+One&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- navbar -->
+    <nav class="navbar">
+      <a class="brand" href="">
+        <i class="fa-solid fa-couch brandIcon"></i>
+        <span class="brandName">MYFURNITURE</span> </a
+      >.
+      <!-- checkbox -->
+      <input type="checkbox" id="check" />
+      <label class="icons" for="check">
+        <!-- menu bar -->
+        <i id="menuIcon" class="fa-solid fa-bars"></i>
+        <!-- cancel bar -->
+        <i id="cancelIcon" class="fa-solid fa-x"></i>
+      </label>
+      <!-- nav links -->
+      <ul class="navLinks">
+        <li class="links"><a class="link" href="#home">HOME</a></li>
+        <li class="links"><a class="link" href="#products">PRODUCTS</a></li>
+        <li class="links"><a class="link" href="#banner">ABOUT</a></li>
+        <li class="links"><a class="link" href="#contact">CONTACT</a></li>
+      </ul>
+    </nav>
+    <!-- hero section -->
+    <section id="home" class="hero">
+      <!-- text content -->
+      <div class="heroText">
+        <h1 class="heroTitle">MODERN FURNITURE FOR YOUR HOME</h1>
+        <p class="heroPara">
+          DISCOVER STYLISH AND COMFORTABLE FURNITURE FOR YOUR LIVING ROOM,
+          BATHROOM AND OFFICE
+        </p>
+        <button class="heroButton">SHOP NOW</button>
+      </div>
+      <!-- image content -->
+      <div class="heroImage">
+        <img class="furnitureImage" src="./images/hero.jpg" alt="no image" />
+      </div>
+    </section>
+    <!-- products -->
+    <section id="products" class="products">
+      <!-- heading -->
+      <h1 class="productHead">Our products</h1>
+      <!-- product container -->
+      <div class="productContainer">
+        <!-- card 1 -->
+        <div class="card">
+          <!-- image -->
+          <img class="cardImg" src="./images/chair.webp" alt="no image" />
+          <!-- product name -->
+          <h3 class="productName">CHAIR</h3>
+          <!-- product price -->
+          <p class="price">$150</p>
+          <!-- button -->
+          <button class="cardButton">BUY NOW</button>
+        </div>
+        <!-- card 2 -->
+        <div class="card">
+          <!-- image -->
+          <img class="cardImg" src="./images/sofa1.webp" alt="no image" />
+          <!-- product name -->
+          <h3 class="productName">sofa</h3>
+          <!-- product price -->
+          <p class="price">$200</p>
+          <!-- button -->
+          <button class="cardButton">BUY NOW</button>
+        </div>
+        <!-- card 3 -->
+        <div class="card">
+          <!-- image -->
+          <img class="cardImg" src="./images/bed.jpg" alt="no image" />
+          <!-- product name -->
+          <h3 class="productName">BED</h3>
+          <!-- product price -->
+          <p class="price">$280</p>
+          <!-- button -->
+          <button class="cardButton">BUY NOW</button>
+        </div>
+      </div>
+    </section>
+    <!-- banner -->
+    <section id="banner" class="banner">
+      <h2 class="aboutHead">ABOUT US</h2>
+      <p class="aboutPara">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem
+        aperiam iste fugiat similique ab a aliquam sequi ullam et, aspernatur
+        eos pariatur cupiditate rerum deleniti eaque atque obcaecati praesentium
+        vitae? Repudiandae, distinctio? Aut tempora delectus asperiores, unde
+        minus quod dicta, voluptate quaerat repudiandae obcaecati accusantium a
+        assumenda expedita libero perferendis odit! Dolores labore quia
+        asperiores porro voluptate, officiis rerum quam.
+      </p>
+      <button class="aboutButton">LET'S TALK</button>
+    </section>
+
+    <!-- footer -->
+    <section id="contact" class="contact">
+      <!-- contact -->
+      <div class="contactDiv">
+        <h3 class="contactHead">Contact Us</h3>
+        <h4 class="contactPhone">+001-5455555</h4>
+        <p class="contactMail">Info@gmail.com</p>
+        <div class="socialIcons">
+          <a class="iconLink" href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+          <a class="iconLink" href="https://www.instagram.com/accounts/login/?hl=en"><i class="fa-brands fa-instagram"></i></a>
+          <a class="iconLink" href="https://x.com/i/jf/onboarding/web?mode=login&redirect_after_lo="><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <!-- subscribe -->
+        <div class="subscribe">
+          <h3 class="subHead">Join Us Mail</h3>
+          <div class="box">
+            <input class="subInput" type="email" placeholder="Email" />
+            <button class="subButton">JOIN</button>
+          </div>
+        </div>
+         </section>
+     <!-- foot -->
+      <p class="footer"> &copy; Designed BY NOV 26 Luminar Technolab, All rights reserved</p>
+   
+  </body>
+</html>
