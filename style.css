@@ -210,7 +210,6 @@ margin-top: 30px;
 }
 .footer{
   padding: 10px;
-  margin: 2px;
   text-align: center;
   background-color:#5c4b40 ;
   color: white;
@@ -218,6 +217,8 @@ margin-top: 30px;
 html{
   scroll-behavior: smooth;
 }
+
+/* annimation */
 
 @keyframes FadeIn{
   0%{
@@ -262,7 +263,7 @@ html{
   top: 9%;
   left: 0;
   width: 100%;
-  /* height: fit-content; */
+  height: fit-content;
   }
   .links{
     background-color: rgba(0,0,0,0.5);
@@ -283,13 +284,25 @@ html{
     width: 250px;
   }
   .banner{
-    /* padding: 0px 20px; */
+    padding: 0px 20px;
     height: fit-content;
+  }
+  .aboutHead{
+    margin-top: 30px;
+  }
+  .aboutButton{
+    margin-bottom: 30px;
   }
   .contact{
     display: flex;
     flex-direction: column;
     gap: 30px;
     height: fit-content;
+  }
+  .subInput{
+    width: 200px;
+  }
+  .footer{
+    font-size:12px ;
   }
 }
